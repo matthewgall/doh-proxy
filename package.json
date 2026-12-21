@@ -11,7 +11,7 @@
     "@types/dns-packet": "^5.6.5",
     "commander": "^15.1.0",
     "itty-router": "^5.0.24",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "wrangler": "^4.173.1"
   },
   "dependencies": {
